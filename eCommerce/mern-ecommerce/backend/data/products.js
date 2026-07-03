@@ -1,0 +1,66 @@
+// Seed data — no `user` field here because the seeder script assigns
+// the admin user's id to every product at seed time (see seeder.js).
+const products = [
+  {
+    name: 'Mechanical Keyboard',
+    image: '/images/keyboard.jpg',
+    description: 'A tactile 75% mechanical keyboard with hot-swappable switches.',
+    category: 'Electronics',
+    price: 89.99,
+    countInStock: 12,
+    rating: 4.5,
+    numReviews: 8,
+  },
+  {
+    name: 'Wireless Mouse',
+    image: '/images/mouse.jpg',
+    description: 'Ergonomic wireless mouse with adjustable DPI settings.',
+    category: 'Electronics',
+    price: 29.99,
+    countInStock: 25,
+    rating: 4.2,
+    numReviews: 14,
+  },
+  {
+    name: '27" 4K Monitor',
+    image: '/images/monitor.jpg',
+    description: 'Color-accurate 4K IPS monitor, great for design work.',
+    category: 'Electronics',
+    price: 349.99,
+    countInStock: 5,
+    rating: 4.7,
+    numReviews: 22,
+  },
+  {
+    name: 'Canvas Backpack',
+    image: '/images/backpack.jpg',
+    description: 'Durable canvas backpack with a padded 15" laptop sleeve.',
+    category: 'Accessories',
+    price: 44.5,
+    countInStock: 30,
+    rating: 4.0,
+    numReviews: 6,
+  },
+  {
+    name: 'Insulated Water Bottle',
+    image: '/images/bottle.jpg',
+    description: 'Keeps drinks cold for 24 hours or hot for 12.',
+    category: 'Accessories',
+    price: 19.99,
+    countInStock: 50,
+    rating: 4.8,
+    numReviews: 31,
+  },
+  {
+    name: 'Desk Lamp',
+    image: '/images/lamp.jpg',
+    description: 'Adjustable LED desk lamp with three brightness levels.',
+    category: 'Home',
+    price: 24.99,
+    countInStock: 18,
+    rating: 4.1,
+    numReviews: 9,
+  },
+];
+
+export default products;

@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f4f5f2;
+  color: #14181c;
+}
+
+/* Keep focus rings visible for keyboard users instead of stripping them */
+:focus-visible {
+  outline: 2px solid #1f6f5c;
+  outline-offset: 2px;
+}
